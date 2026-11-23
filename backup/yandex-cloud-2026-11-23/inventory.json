@@ -1,0 +1,645 @@
+{
+  "captured_at_utc": "2026-11-23T18:22:21Z",
+  "cloud_id": "b1g3usp5otsfnr55k6q7",
+  "folder_id": "b1gtg5rv0r91fuigheje",
+  "folder_name": "default",
+  "iot_registry": {
+    "id": "are2argbfe2hr8kg55u1",
+    "folder_id": "b1gtg5rv0r91fuigheje",
+    "created_at": "2024-03-05T20:13:02.684Z",
+    "name": "aniko-iot-device-registry",
+    "description": "IoT device registry to interact with.",
+    "status": "ACTIVE",
+    "log_options": {
+      "folder_id": "b1gtg5rv0r91fuigheje"
+    }
+  },
+  "iot_registry_certificates": [
+    {
+      "registry_id": "are2argbfe2hr8kg55u1",
+      "fingerprint": "275dc331525a51ca33dcca4073dc00b1d3b8da42",
+      "certificate_data": "-----BEGIN CERTIFICATE-----\nMIIEpDCCAowCCQDnpofLZWrlSjANBgkqhkiG9w0BAQsFADAUMRIwEAYDVQQDDAlsb2NhbGhvc3QwHhcNMjQwMzA1MTk0NTQyWhcNMjUwMzA1MTk0NTQyWjAUMRIwEAYDVQQDDAlsb2NhbGhvc3QwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQDTGvDAMEgSqHe0+W2t7Y9wxeX2N5r13yt76hKFE/rATkCiVyBVe3oJe6ZBfbe/YPEbUcF0J1CeYlrBj9MVVcxFsz128YKhXhYospETnuRgzybi5tc7uLcs/YVjXS7XK0U018aDbTCCysdsGukKPfQprBGdme+eRWOSLuexZRTAaeT57VY1sTnPK6nZ8bxA7484n1y8s+kU0su8TnQnp7+iTwr2YYsCIDgMjefDGijKchUxl+o67He8zEx6MDq/L1HsXJ+xwPb8JZoFhp5Deylty/q1tmKJGxnpE8GoDEpOp8X3VWHO5PeUNRCQE6EOGgEolaSM8iWkP0S5pPJoB1Zo9OZwyO4g9Fycij2Oaxg87vWIcHfAR8TnRx0iNagb/7v3tBzBU0/RSWWIGQT7GklZNULwMUuclPPcozA+CFphUNOTTWoFb84ZnVVQIEDU3ysm20vTvNiAfaC9wL7lp9RmrXSnsJcqacokEzo3jTGsio0YkaVKVmxLVnd7o5uOT2wE8uxuixfTXG30folEo12ANN2wGHsLYEzfsBhHrXTUa8tcQMy1rCyjwyqKzVUn6PXUi5VcuM5CS3P9AMjW6qlwBIsfD6yP9eHr367UemLMTCIX7fFNDqU9Nx9UzL1LYZo4XqQR/MTU6wkj9hdPCfJ4aHyKNQg7t1iQRHYljh/h0wIDAQABMA0GCSqGSIb3DQEBCwUAA4ICAQA0NPLeF+uoPH4RpwBcwTNKjQAgk4rLd318Oub7FgslWxSpeQ++cQbVjQ5b5uPqh3VI7zfw1HdarWaBntTd5wMd61FoDWdzRsB6/J/mXeOSTvVfd4/Cz2fn7Zmxe0563qnsXQ+K1W8zm6RHsm5S+SWUMWcym/GaiLYJvwiG1X/iSzwo+ktaC2KJFZAAxFmcsbrg9uAnxb0ZdU0m9YvOnIyOdWwFR7KogdMD/aa0+5wneCQfRiMdIKPIrOhOd1+MDQsyb43B3fM8ZoZ0g4sWVj6RK69ckv3U/jZ6RqryxvutN0CLPVrAOTJ9z6OEqQ8CduPv+1nkcWPYi6ZGN3zh1IntbjX6vWGEOh0XifzIfN0tf7DkAZgplgfmUWjTWbDVxenhZpa4c/zZIyB0ajCVYXhlP7ywRCemhs9lpbgdc273S1JAGPI8J/drCsvvREX/NRRHZtQM0Bj/xZohI1yfMLeoKE8QwtJuEwE7kHnMd1wSyCsqYLSpTxx2phoxqlDT+fp4VknxCWsuW3SVdeITQ5Py5MwdCSbiH06PAI0sn5xS97Uc7g79CGNEECu6ZqbJj/547n8z5CvPClSL5eX83BHpKC8EU85En0PYrybCuU7C0O4IWZGuyRHmgvmQ2VNMRitlJL1haMZkUrxKwhQMkU1FFZzLYZ8cqDJ0xlZPjZzaIA==\n-----END CERTIFICATE-----\n",
+      "created_at": "2024-03-05T20:13:02.684Z"
+    }
+  ],
+  "iot_registry_passwords_ids_only": [
+    {
+      "registry_id": "are2argbfe2hr8kg55u1",
+      "id": "are4471ihimo0bdg6top",
+      "created_at": "2025-09-29T21:13:24.091Z"
+    }
+  ],
+  "iot_devices": [
+    {
+      "id": "are3tumc1rl90r7kflvl",
+      "registryId": "are2argbfe2hr8kg55u1",
+      "createdAt": "2025-10-10T19:52:30.529Z",
+      "name": "watering-system",
+      "description": "turn on pump and valve 1. monitor valve 1. stop pump if valve 1 blocked.",
+      "status": "ACTIVE",
+      "monitoringData": {
+        "lastAuthIp": "<redacted-ip>",
+        "lastAuthTime": "2026-04-13T01:29:18.629900289Z",
+        "lastPubActivityTime": "2026-04-13T01:29:18.801874384Z",
+        "lastSubActivityTime": "2026-04-13T01:29:18.743805489Z",
+        "lastOnlineTime": "1970-01-01T00:00:00Z",
+        "lastDisconnectTime": "2026-04-13T14:40:22.338592819Z"
+      },
+      "certificates": [
+        {
+          "device_id": "are3tumc1rl90r7kflvl",
+          "fingerprint": "146193aca5a758b6c73743b87aee92d0f131784d",
+          "certificate_data": "-----BEGIN CERTIFICATE-----\nMIIFCTCCAvGgAwIBAgIUUFdtzgEmGWyhrXJOBFIxwMqHjEYwDQYJKoZIhvcNAQELBQAwFDESMBAGA1UEAwwJbG9jYWxob3N0MB4XDTI1MTAxMDE5NTEyMVoXDTI2MTAxMDE5NTEyMVowFDESMBAGA1UEAwwJbG9jYWxob3N0MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxGx4qMlttJtW47GsietjGwlyeJFWpSJ4bb45fP3OAdskSYxtw/nTJEuKGg5xlvNlCiT4VqibUXkPD09pC2KOudkP28dJ8Nj/i1w2/8xvXpLpYVS81J8rwlxSUdB5aLy9WAzqzLUwVq5eYKJ8L3c6X6l1u0kDITjCDtbOTWo3guvA8FTZ7oaDc3c9O970d7F120yQzMXWLEymoImAONrr/J84UgSnHa3Qd7YtZ9Y6KgZX0JEWCT4Ff0KbZgi/+ghekn+rytO+KJdA99k88CIzQJLgFQKVzbTzzgu7Ok5fTY14zQ399svCvxjSw6soyytu+cf4JFJ+11j2FK6y9fNbfZrA6MvHpqi6vmyj0EyF8dC9PIs3hyI6HM8+62sbsAQXLM8O2lQJHL24/YByn8/gW/8ptJLMGGMwOoiW5vrf7vdLRWsvR+TRNoY59HOr+XgYP+PWr0/B6FBszGCJxWTAwH243R4BTsiIOjSyAEJStUManx17/T/DtXdK5vXqsDTKlmqjkNOZTkYr7eiBVRyeV8ovq2r/3OJ7mOXylL+yt88W+Xrc7oeDKKnQvc2Ayg//LW3eGSoC1Cx5gMnFQvuiUKqvvny5gTyzvpzDFYGHAOqpwtaRfZnKgAXyB+pou/Y6LKjViwjirwjgUz6W9Or0AJ/LFoO5X8Sqb8MzHePLj/ECAwEAAaNTMFEwHQYDVR0OBBYEFHAxPWmZ/2kGDY9CazW7wg9wig1eMB8GA1UdIwQYMBaAFHAxPWmZ/2kGDY9CazW7wg9wig1eMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggIBAB73VrOKizlKUo28bUgEZT/Nvsu6LUz1Wiq2ALpNr7piSh3BHKNoX5eP20b2PbOEfYxDvWiukmEzVpZaG0XuycV/QKAsyNleX5CzIDFzFw+Yvou9LzL6Rhe6tVPTTNmPUDyB7/akf5FsE3Dn0cwol08Ve3jz3nCF1pXTpZZJzDzHsWnrvIPB7oR7cAQr7W2sIpNgdhUrCy5RAy19RMy+YMI8rJqC1y32qO/+KcoiGiSTqar4w0xjC0RhNTD/orjGKVvLS/drMAXkMQKdgn4NtRxM6SrT6MUXESeiQN8TmB9kZIF/dMLQcDJeK70lrjEsFzV7TqK4PyUhWjWcng0oQ5Vc4uMiHakiyvAKdQv0c53t/UlhMwmbAwlkPQhi5AdzFQ2ENxGqywd/rIcR4ByyrsLzP8rqFTI/okcKpTJItLip4f2CwKnegI8T5sA6VFTEzv+luGGLQ5If++amCFzNQJ2psTijoAajUOVtKR/UvzOQNohpHApSJMFOMgK12L4+if1+OFTlq+ZQeXB1slUscPImGqDVy2uEOVPnZh7j5Dhe/zagipRWmy3L+YJwPMK3RSMsZHN/xtir6Ls5S8U3eTxbSwZvBh2fjCkxs2UU+M3//U3CVsEZF/XqHMDSHCb5J2PX5ZIiOmXdQizLuU2ufno6HAgYTS/j2Q5I5VzHhsy+\n-----END CERTIFICATE-----\n",
+          "created_at": "2025-10-10T19:52:30.570Z"
+        }
+      ],
+      "passwords_ids_only": [
+        {
+          "device_id": "are3tumc1rl90r7kflvl",
+          "id": "areljje5bnl5fqcag5ca",
+          "created_at": "2025-10-18T09:21:55.136Z"
+        }
+      ]
+    },
+    {
+      "id": "area23bk3dujmoc0jfe9",
+      "registryId": "are2argbfe2hr8kg55u1",
+      "createdAt": "2025-09-21T19:33:19.740Z",
+      "name": "wemos-d1-esp8266",
+      "description": "Wemos D1 mini lite, signal from D1 contact",
+      "status": "ACTIVE",
+      "monitoringData": {
+        "lastAuthIp": "<redacted-ip>",
+        "lastAuthTime": "2026-10-06T18:55:36.488387222Z",
+        "lastPubActivityTime": "2026-10-06T18:55:36.618522413Z",
+        "lastSubActivityTime": "2026-10-06T18:55:36.530652732Z",
+        "lastOnlineTime": "2026-10-06T18:55:36.618522413Z",
+        "lastDisconnectTime": "2026-10-06T18:55:59.119065296Z"
+      },
+      "certificates": [
+        {
+          "device_id": "area23bk3dujmoc0jfe9",
+          "fingerprint": "c89cee8243ed19b32c3bbc285db5a9bd4710b086",
+          "certificate_data": "-----BEGIN CERTIFICATE-----\nMIIFCTCCAvGgAwIBAgIUGoFhF+JZgZysHWrzZUitsAPn0QkwDQYJKoZIhvcNAQELBQAwFDESMBAGA1UEAwwJbG9jYWxob3N0MB4XDTI1MDkyMTE5MjcxOFoXDTI2MDkyMTE5MjcxOFowFDESMBAGA1UEAwwJbG9jYWxob3N0MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAx1tYOSx7Vrq4jxEQpw5KjIRXrUaLvSl9J/NgDEVnu0lPZkpF2bYvgII5v16E7qklnIMTzXDTaA+h7XQDH+f3jFVwhAYyQjxDOad7ZaGZqHSAv/YF52e/Rdrbg7XeyB88Rt8MfhadQo1jiP4fauQlwiNLC1+AVcgnJrVSWhYGaFvd05bvU0L7RO0+B7B/uC/LTgWbhNm2AfZqSiujvUrxi+WMscFj+R4DdMIMeuSzIc/pZ0gpsCARkkKoH0pq8DMJask2/exS9oGWeAO+cCk3tdVdmx06yfI366EaxZqoyPGDULRAsst57shtrSEcviZ0dOjhaiAWBPMhsuG+Y7ZTit0Bszd54ZJf4W6F1Lv4g/TZhwQZuKN8ESVAvHNV/6Lrq0TlPmhXO8/OYTKh/DyL1XDpdwpFies+xDnxfy4qyX6YVoOmVFsIXMyA0vglvLYwCU1w1KDfgmYZy5TVpZSR7YSYTfyv6YwvCrmBRcErI3SfdmLJIgLrxhgHvsqwvRwG0pUTVMgmZmPGeWMV3rbGiGCOSYTaOBsvYrkMIKNg20qlDzlTBdNKkAvwB2YlT/kCOxWVnlVVXAbcYi1h+49d0GXcXJ6U4o4Gw8iMLjiihxEQ0z0MXDMJfWxAqDHNgyxuT4SoryGp8wngxemw3AGkjziLB9sWIA8be3hY7ajONY0CAwEAAaNTMFEwHQYDVR0OBBYEFGyVM5t7bccbU88er3IoNchjg/8xMB8GA1UdIwQYMBaAFGyVM5t7bccbU88er3IoNchjg/8xMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggIBAI61FdVQSgKWFWj9wtdYDk4On8EqcoX9RKzyIjf4IkNrxn+C2dWXBVPtPX9/UMm10aZgAvL4TSNhZEJe1MUsjVdVjlDappGykgaC152XICi3xWh97v7pywgN19E2X84+Tscn20z0ZFJy2e/LcazcO3Gyb0TT2z6r6YCwI5JiwpuJcpSmuOQu+RoDsdlYHr2afGKfeu3QlPqlCi7yri0F1uhfoNuXnPnQ4uHiwmDry5FEhqpYDcP9QZiimBJGDx4+UTLs8XuzeuiVgpQboVl5OhKZTWac/gKpM754ZGcSaHNYAoseG83l3HyEzMFrpoj5IscCyp0+YyuQhsmJF2kzIC/NbVShDBQJT1RY76/FVL7N+mdg/ptjeK0xww5qpv/AvEzDcMhPGFuNPgeKmpMXSDbSWWIZhRQyJ9Lm7yA3gtwDrv790dNhceb/8Haks7DYvG7SHLwNW5nOzcz8wGdeNb6QDT7bGNJ6CYaKZuzntIUpZt/eIKtnK3b/cnrLqefSlKrjWgQBm+FK5CvC0BrwiHswt/668ohBk1/kMB6Lr9VLBqL4WQxnWVVbuaTDw4GrPowjyqyhD7Sv0FwuVOAXil81QckryXJgQ3ZPSCW0GC671IFQpegt1CgYRpqvyXThH6b5yePPA0cT6sDv9oaGYcaMUdzUouzSuCwyhFy+wwCS\n-----END CERTIFICATE-----\n",
+          "created_at": "2025-09-21T19:33:19.782Z"
+        }
+      ],
+      "passwords_ids_only": [
+        {
+          "device_id": "area23bk3dujmoc0jfe9",
+          "id": "aremaroa9c1ovdtfbcvp",
+          "created_at": "2025-09-21T19:33:19.791Z"
+        }
+      ]
+    },
+    {
+      "id": "arej5n9p7nm14dqmsd68",
+      "registryId": "are2argbfe2hr8kg55u1",
+      "createdAt": "2025-09-25T18:16:54.517Z",
+      "name": "nodemcuv2-esp8266",
+      "description": "Testing sketches on this device",
+      "status": "ACTIVE",
+      "monitoringData": {
+        "lastAuthIp": "<redacted-ip>",
+        "lastAuthTime": "2025-10-11T14:04:01.971266254Z",
+        "lastPubActivityTime": "2025-10-11T14:04:02.419441007Z",
+        "lastSubActivityTime": "2025-10-11T14:04:02.209671572Z",
+        "lastOnlineTime": "2025-10-11T14:04:02.419441007Z",
+        "lastDisconnectTime": "2025-10-11T14:04:24.920225842Z"
+      },
+      "certificates": [
+        {
+          "device_id": "arej5n9p7nm14dqmsd68",
+          "fingerprint": "61814ded00f16e7fec7bca551ed12719af0db23b",
+          "certificate_data": "-----BEGIN CERTIFICATE-----\nMIIFCTCCAvGgAwIBAgIUdOwihxnTi9nI6/pQDc0UxLKf35YwDQYJKoZIhvcNAQELBQAwFDESMBAGA1UEAwwJbG9jYWxob3N0MB4XDTI1MDkyNTE4MTYxMloXDTI2MDkyNTE4MTYxMlowFDESMBAGA1UEAwwJbG9jYWxob3N0MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzSXPeqYlfDkjufu2rsmnQNnnvxMRyDnPE++hZxC16uKvu8wj8LwyEdHO+4PoOlE57ru8RGk4f2Tfa1DOsjcNqTmKpWyxVcJ5nMbzEAy56M05Wc+XZJ0t28G2p3cUZZbtrNhAcGdq2zFjww5JFdoXQT+crE2zKyOz/5C0J0qcTa967taFaUfCqEYNoAJNVrLVlenf79kgmes95OGn+jB93m+woQn7bji0yTURqoH4ESS8lh3ZtITxiP2dDOuQwM92kMuN+i/i9jK6ifVhXQm2drqrv/Qk4NquK/DpOdGxoH2fx3DmuH/d5m4K15PWKtqmzszdiT3a07lOGG2jKgSwyiTPlEC4yQop06Q6OCd0ZVKMFEeM8SgNLuLdZxJmK0EWC1VHMpS8x+sJ08bRb6N2gEAkE58qu0C8ikOv9Ec26Px8N3rqyBFQdqpfTtZvaXCzXWlEdB1dgoffJTUvnOGqXXwjXXN9QKnNSxagErB8laFlVIcvCGJxGRV5HnumGyB7KNmKwqJPsyZQGj/lAhvVrJl6iDrXKD0i6kLmoJOSGATuG98uZasD4qxL1QUXuCmaVG/hK5v/JBf5pbbsB7lsJDuFRLDf7TEio7LWXx2HzaYLQhOcytnNVWlXY7NtC2nZI/oKV832mO+v2SRJS3bpaWesnuRNLFBFuo6kYvQwYIUCAwEAAaNTMFEwHQYDVR0OBBYEFGgLEgdq/nCqU4hlHE+nHeZaIkiZMB8GA1UdIwQYMBaAFGgLEgdq/nCqU4hlHE+nHeZaIkiZMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggIBAHGcJSmcG1SpTPo6s2ciK3lsSJQjZQ+XC6cpvYCjU7pk/5VKyjp4E+13d2f8gEuKmMyCx2eopoL8ZPiJwLn61N6p+SkTdfXgUVTmFsxhjgLmppkTbyLHNeFeONLWCF1MFfQZJnsgj9JzVl8Jyd8QsGa4X6zHHfUylxopTyYvcQHURf3cjw1bU8eF6rrKAediR89JgqtLnNG4CeBjxbTxJGtFbx+a39nLEQp5Qb9OodTF9zNusGVzBdIHEnXFF+tEng2TSK5t4yi5QdIbs9fEgXLq74XSsODN9+1j9/p4XlftXEeSv/R3gkxKhknKCksiwDB1RGpDU6wkAZNETw2Z67sKSUDp/StRlvMZvDcHiBwLJXH5GiMRNvA52WZVJb6f8E2Z6Cmpj1i4dOkbubKRGXh4vymbjdxJCvjRlt2uWsp7ea8lSxYqdh3LHpqKQQmBsVPYCmeKkRIjRM/B6IDpfmxXkmB1FSd55gHO+e4uyrIljMZJtM0W9A4FbYfmh0MYPZ+rNtr7qaRpZOnLWAAgKQPTQWvK2NtAdaXJunuciguv6uFyiFZx17oA0pDs/qZGhI2Lk1mD9ynLh1u828t+YHh0jbVISTrO2S3+MxLe6oqoiqTArxAS0uk4iNNsYflYRBIBkCpdZ3vjjxtEtcCFPc8b2o8LNHHiMpiIj40LY1Ek\n-----END CERTIFICATE-----\n",
+          "created_at": "2025-09-25T18:16:54.558Z"
+        }
+      ],
+      "passwords_ids_only": [
+        {
+          "device_id": "arej5n9p7nm14dqmsd68",
+          "id": "are7ufu85fkescvkfgq4",
+          "created_at": "2025-09-25T18:16:54.570Z"
+        }
+      ]
+    },
+    {
+      "id": "aret0diin7qbiequj712",
+      "registryId": "are2argbfe2hr8kg55u1",
+      "createdAt": "2024-03-05T20:20:47.645Z",
+      "name": "esp8266-air-quality-manager",
+      "description": "Device for reading data from air quality sensors and fan management.",
+      "status": "ACTIVE",
+      "monitoringData": {
+        "lastAuthIp": "<redacted-ip>",
+        "lastAuthTime": "2026-01-25T20:01:01.442537344Z",
+        "lastPubActivityTime": "2026-01-25T20:01:01.487210082Z",
+        "lastSubActivityTime": "2026-01-25T20:01:01.519238916Z",
+        "lastOnlineTime": "2026-01-25T20:01:16.488452690Z",
+        "lastDisconnectTime": "2026-01-25T20:01:38.989116626Z"
+      },
+      "certificates": [
+        {
+          "device_id": "aret0diin7qbiequj712",
+          "fingerprint": "52aa27449dd1b3db13434999d0cb3f2cd13c1a81",
+          "certificate_data": "-----BEGIN CERTIFICATE-----\nMIIEpDCCAowCCQDGUsCJjy8IvjANBgkqhkiG9w0BAQsFADAUMRIwEAYDVQQDDAlsb2NhbGhvc3QwHhcNMjQwMzA1MjAxOTU5WhcNMjUwMzA1MjAxOTU5WjAUMRIwEAYDVQQDDAlsb2NhbGhvc3QwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQDUNGglmsuu3sTKseLf2fbSaW9geT8Ioimqr1ZW+EsNm5k5KO/6roVAEzZQuuveZu3qwMUVpwvjJ6odjuCVfhje7xTaBrZfVASvPbdaU6N9FPTOb6Q4Oyug/qS+rxWYAzBbFOBbrqCNs6Ucl2yip/N/mlIVkjELYQH0NxLW5aI9guXGc/9em4BsueGwg9UKy1J0LCgJw5dlij1FvSsEu0btlDQ/Ll3ZAY/V3mI+qQX+SERL67I8W4e8iTfVoyJarXB4ObpKmM3vjSAY28IrBAeDIG/jhRNqSfqcT15LAhVZwkjLasxcZ1x6kQdPChT4p3TNcH1n2GfSEt/tfbJpvNBsmXXMfP8SVSRlP8TIGUspPxAjLT8V1R6X4wXuFaoLNICNtfvpZJcMUcj5NE5H0/fLCGzs7poXB6cyBuDeZq0QYX7WAGEpSzTFItf4r2NaBUIRmbsPZNRnUM+AsMBmnAZASBS2dK8wry2QngOMpIzBRndIOVdLCgpyuyNIJLMTmeP0oUn/UQA/QM4pvpr/7IcR5J0GAkutzQJYwTtrcK8E9XWPFwwS3nckDyJgSpNwRIM2nDXMdWRr7L3qbouplrq8s3Tde4+H5xsmY2nEjklWXq4nLZqmreGyUT/jZx3sMFyn7vd2UpWhYxe6i62IQGtwuYUHR1OdhcMPDR5x2649ZQIDAQABMA0GCSqGSIb3DQEBCwUAA4ICAQCjZpsFTvru+NcLhg2VRZr3rIzZxYiAzrgbu5RvRGEBnzZUMnmXY3mbn0nm5SfamOWWTyOZmPzfNdmxwqCLyQbLAZld7+lwZl2AcFGcs5PznKnxRwgOb8YVeDu8JC2KthuIobR1QsxV1uQt3eo6/L9ZmGHIWg2d7bmnMSpj6J+0RzJumoBY1p84n8FeguyAkaeGhZF1iRfPaardPjJwO+o884sK6NUCUzjrPxffskeZXdkvC9AfZkb47seN+gv6UOO6o/BeXyq2eaV4x3z4QQoHRzonI3F1SfzLU1//58MpSSwDyf1MF6H6nxgHdnmsj7a8HUU/ZF/VR/GSVmmj0pQpoziO/ZrPir7t0XnzmC3u1YVTeRqY0H2BmtkyISG5Dvy//Cdcuv/NvobbW1atOuTxrGdxgoMBlIsLHeZOLsBH8ARHgkXYupeqP0Q10LI2YysLu3YMzpNV+dUHEl/RiPYy5V3877NnwemLurpdOAwMTFpbxwXNC01/t87m4Ms71YnngPtp4A2feZz2hCaSMJYRTIt338ebawtx2Nps7kunQ+npiOB5BxMMcjg9YcEr6lgk8mhWGuXmScGdEOdcpBZf+BrRIglte9BOxYPRxxrT+YeR0Bmi7W5mfI+HP7VrXtfduCVlbtjNRTGuDC9VJbg4qw1rb8UQDkIe/ZNvLDcVFg==\n-----END CERTIFICATE-----\n",
+          "created_at": "2024-03-05T20:20:47.683Z"
+        }
+      ],
+      "passwords_ids_only": [
+        {
+          "device_id": "aret0diin7qbiequj712",
+          "id": "arejc7ts418on9fo9su5",
+          "created_at": "2024-03-05T20:20:47.702Z"
+        }
+      ]
+    }
+  ],
+  "function": {
+    "id": "d4esl80o8e4aqbpq5kit",
+    "folder_id": "b1gtg5rv0r91fuigheje",
+    "created_at": "2025-09-28T16:32:29.893Z",
+    "name": "smart-home-for-yandex-dialogs",
+    "description": "Created from fresh-fx59/yc-function-smart-home-for-yandex-dialogs",
+    "http_invoke_url": "https://functions.yandexcloud.net/d4esl80o8e4aqbpq5kit",
+    "status": "ACTIVE"
+  },
+  "function_versions": [
+    {
+      "id": "d4eipmvjbvgl1s2bhp3d",
+      "function_id": "d4esl80o8e4aqbpq5kit",
+      "created_at": "2025-11-18T15:48:54.422Z",
+      "runtime": "python312",
+      "entrypoint": "index.handler",
+      "resources": {
+        "memory": "134217728"
+      },
+      "execution_timeout": "20s",
+      "service_account_id": "ajeufv9n9ogbu462kq09",
+      "image_size": "2011136",
+      "status": "ACTIVE",
+      "tags": [
+        "$latest"
+      ],
+      "concurrency": "1",
+      "connectivity": {
+        "network_id": "enpo3q4mthg6tpou3qmu",
+        "subnet_id": [
+          "e2leir1423cn3ll5k54t",
+          "fl8ngu98d4rqgpkp536r",
+          "e9b1h6eum2ec0hi2ao67"
+        ]
+      },
+      "secrets": [
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-id-55u1",
+          "environment_variable": "REGISTRY_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-password-55u1",
+          "environment_variable": "REGISTRY_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-id-jfe9",
+          "environment_variable": "PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-password",
+          "environment_variable": "PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-id-sd68",
+          "environment_variable": "TEST_PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-password",
+          "environment_variable": "TEST_PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-id-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-password-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_PASSWORD"
+        }
+      ],
+      "log_options": {
+        "log_group_id": "e234oeod57sh5e6jj6rr",
+        "min_level": "INFO"
+      }
+    },
+    {
+      "id": "d4ecm2lv36vegqgginm0",
+      "function_id": "d4esl80o8e4aqbpq5kit",
+      "created_at": "2025-10-18T10:35:47.637Z",
+      "runtime": "python312",
+      "entrypoint": "index.handler",
+      "resources": {
+        "memory": "134217728"
+      },
+      "execution_timeout": "20s",
+      "service_account_id": "ajeufv9n9ogbu462kq09",
+      "image_size": "2023424",
+      "status": "OBSOLETE",
+      "concurrency": "1",
+      "connectivity": {
+        "network_id": "enpo3q4mthg6tpou3qmu",
+        "subnet_id": [
+          "e2leir1423cn3ll5k54t",
+          "fl8ngu98d4rqgpkp536r",
+          "e9b1h6eum2ec0hi2ao67"
+        ]
+      },
+      "secrets": [
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-id-55u1",
+          "environment_variable": "REGISTRY_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-password-55u1",
+          "environment_variable": "REGISTRY_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-id-jfe9",
+          "environment_variable": "PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-password",
+          "environment_variable": "PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-id-sd68",
+          "environment_variable": "TEST_PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-password",
+          "environment_variable": "TEST_PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-id-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-password-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_PASSWORD"
+        }
+      ],
+      "log_options": {
+        "log_group_id": "e234oeod57sh5e6jj6rr",
+        "min_level": "INFO"
+      }
+    },
+    {
+      "id": "d4eq66cbp0tqfi0igkvq",
+      "function_id": "d4esl80o8e4aqbpq5kit",
+      "created_at": "2025-10-18T09:52:06.523Z",
+      "runtime": "python312",
+      "entrypoint": "index.handler",
+      "resources": {
+        "memory": "134217728"
+      },
+      "execution_timeout": "20s",
+      "service_account_id": "ajeufv9n9ogbu462kq09",
+      "image_size": "2023424",
+      "status": "OBSOLETE",
+      "concurrency": "1",
+      "connectivity": {
+        "network_id": "enpo3q4mthg6tpou3qmu",
+        "subnet_id": [
+          "e2leir1423cn3ll5k54t",
+          "fl8ngu98d4rqgpkp536r",
+          "e9b1h6eum2ec0hi2ao67"
+        ]
+      },
+      "secrets": [
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-id-55u1",
+          "environment_variable": "REGISTRY_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-password-55u1",
+          "environment_variable": "REGISTRY_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-id-jfe9",
+          "environment_variable": "PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-password",
+          "environment_variable": "PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-id-sd68",
+          "environment_variable": "TEST_PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-password",
+          "environment_variable": "TEST_PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-id-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-password-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_PASSWORD"
+        }
+      ],
+      "log_options": {
+        "log_group_id": "e234oeod57sh5e6jj6rr",
+        "min_level": "INFO"
+      }
+    },
+    {
+      "id": "d4eq62qbia2i2h8f3e5s",
+      "function_id": "d4esl80o8e4aqbpq5kit",
+      "created_at": "2025-10-18T09:36:28.896Z",
+      "runtime": "python312",
+      "entrypoint": "index.handler",
+      "resources": {
+        "memory": "134217728"
+      },
+      "execution_timeout": "20s",
+      "service_account_id": "ajeufv9n9ogbu462kq09",
+      "image_size": "2023424",
+      "status": "OBSOLETE",
+      "concurrency": "1",
+      "connectivity": {
+        "network_id": "enpo3q4mthg6tpou3qmu",
+        "subnet_id": [
+          "e2leir1423cn3ll5k54t",
+          "fl8ngu98d4rqgpkp536r",
+          "e9b1h6eum2ec0hi2ao67"
+        ]
+      },
+      "secrets": [
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-id-55u1",
+          "environment_variable": "REGISTRY_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "registry-password-55u1",
+          "environment_variable": "REGISTRY_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-id-jfe9",
+          "environment_variable": "PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "pusher-device-password",
+          "environment_variable": "PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-id-sd68",
+          "environment_variable": "TEST_PUSHER_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "test-pusher-device-password",
+          "environment_variable": "TEST_PUSHER_DEVICE_PASSWORD"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-id-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_ID"
+        },
+        {
+          "id": "e6q048mq3p7o75ovuklj",
+          "version_id": "e6q5vd2rp54530svrh85",
+          "key": "watering-system-device-password-flvl",
+          "environment_variable": "WATERING_SYSTEM_DEVICE_PASSWORD"
+        }
+      ],
+      "log_options": {
+        "log_group_id": "e234oeod57sh5e6jj6rr",
+        "min_level": "INFO"
+      }
+    }
+  ],
+  "function_access_bindings": [
+    {
+      "role_id": "functions.functionInvoker",
+      "subject": {
+        "id": "ajecoa3j3jo617lc6jcp",
+        "type": "serviceAccount"
+      }
+    }
+  ],
+  "lockbox_secret_metadata_values_not_saved": {
+    "id": "e6q048mq3p7o75ovuklj",
+    "folder_id": "b1gtg5rv0r91fuigheje",
+    "created_at": "2025-09-26T12:55:54.673Z",
+    "name": "device-registry-data-55u1",
+    "description": "contains registry id, device ids, certificates and passwords",
+    "kms_key_id": "abjp2m4nekn85u1rtho9",
+    "status": "ACTIVE",
+    "current_version": {
+      "id": "e6q5vd2rp54530svrh85",
+      "secret_id": "e6q048mq3p7o75ovuklj",
+      "created_at": "2025-10-18T09:32:32.398Z",
+      "status": "ACTIVE",
+      "payload_entry_keys": [
+        "registry-id-55u1",
+        "pusher-device-id-jfe9",
+        "test-pusher-device-id-sd68",
+        "test-pusher-device-private-key",
+        "pusher-device-private-key",
+        "pusher-device-password",
+        "test-pusher-device-password",
+        "pusher-device-cert",
+        "test-pusher-device-cert",
+        "root-ca",
+        "registry-password-55u1",
+        "watering-system-device-id-flvl",
+        "watering-system-device-password-flvl"
+      ]
+    },
+    "deletion_protection": true
+  },
+  "kms_key_metadata": {
+    "id": "abjp2m4nekn85u1rtho9",
+    "folder_id": "b1gtg5rv0r91fuigheje",
+    "created_at": "2025-09-26T12:55:50Z",
+    "name": "kms-symmetric-key-no-rotation",
+    "status": "ACTIVE",
+    "primary_version": {
+      "id": "abjj5o7883idkk1n74tk",
+      "key_id": "abjp2m4nekn85u1rtho9",
+      "status": "ACTIVE",
+      "algorithm": "AES_256",
+      "created_at": "2025-09-26T12:55:50Z",
+      "primary": true
+    },
+    "default_algorithm": "AES_256"
+  },
+  "service_accounts": [
+    {
+      "id": "ajepimt8cnejg7ar4nc8",
+      "folder_id": "b1gtg5rv0r91fuigheje",
+      "created_at": "2025-09-28T18:12:33Z",
+      "name": "github-functions-admin-sa-user-first",
+      "last_authenticated_at": "2025-11-18T15:40:00Z",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "ajeufv9n9ogbu462kq09",
+      "folder_id": "b1gtg5rv0r91fuigheje",
+      "created_at": "2025-09-30T15:12:37Z",
+      "name": "service-account-functions-admin-first",
+      "last_authenticated_at": "2026-09-18T05:40:00Z",
+      "status": "ACTIVE"
+    }
+  ],
+  "folder_access_bindings": [
+    {
+      "role_id": "functions.admin",
+      "subject": {
+        "id": "ajepimt8cnejg7ar4nc8",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "iot.devices.writer",
+      "subject": {
+        "id": "ajeufv9n9ogbu462kq09",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "iam.serviceAccounts.user",
+      "subject": {
+        "id": "ajepimt8cnejg7ar4nc8",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "lockbox.payloadViewer",
+      "subject": {
+        "id": "ajeufv9n9ogbu462kq09",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "logging.editor",
+      "subject": {
+        "id": "ajepimt8cnejg7ar4nc8",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "vpc.user",
+      "subject": {
+        "id": "ajepimt8cnejg7ar4nc8",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "kms.keys.encrypterDecrypter",
+      "subject": {
+        "id": "ajeufv9n9ogbu462kq09",
+        "type": "serviceAccount"
+      }
+    },
+    {
+      "role_id": "iot.registries.writer",
+      "subject": {
+        "id": "ajeufv9n9ogbu462kq09",
+        "type": "serviceAccount"
+      }
+    }
+  ],
+  "wif_oidc_federation": {
+    "id": "ajepg768n8ms5sipcugh",
+    "name": "ci-cd-github-federation",
+    "folder_id": "b1gtg5rv0r91fuigheje",
+    "description": "used to push data from github to yandex functions directly, without need to edit function manually in web interface",
+    "enabled": true,
+    "audiences": [
+      "https://github.com/fresh-fx59"
+    ],
+    "issuer": "https://token.actions.githubusercontent.com",
+    "jwks_url": "https://token.actions.githubusercontent.com/.well-known/jwks",
+    "created_at": "2025-09-26T12:24:19.026806Z"
+  },
+  "wif_federated_credentials": [
+    {
+      "id": "ajeehub0nje2j7879oi9",
+      "service_account_id": "ajepimt8cnejg7ar4nc8",
+      "federation_id": "ajepg768n8ms5sipcugh",
+      "external_subject_id": "repo:fresh-fx59/yc-function-smart-home-for-yandex-dialogs:environment:preprod",
+      "created_at": "2025-10-04T11:15:04.308967Z"
+    },
+    {
+      "id": "ajevulkhem896cseb2u1",
+      "service_account_id": "ajepimt8cnejg7ar4nc8",
+      "federation_id": "ajepg768n8ms5sipcugh",
+      "external_subject_id": "repo:fresh-fx59/yc-function-smart-home-for-yandex-dialogs:ref:refs/heads/main",
+      "created_at": "2025-09-28T18:12:48.766735Z"
+    }
+  ],
+  "log_group": {
+    "id": "e234oeod57sh5e6jj6rr",
+    "note": "Cloud Logging API returned 'Unavailable' for every folder on 2026-11-23; metadata not captured. Log retention is short; no log export kept."
+  }
+}
