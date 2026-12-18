@@ -6,7 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a Yandex Cloud serverless function that implements the Yandex Smart Home API for controlling IoT devices (smart switches, watering systems) via Yandex Alice. The function acts as a bridge between Yandex Smart Home and physical devices connected through Yandex IoT Core MQTT broker.
 
-**Current version**: 0.16.2 (see index.py:12)
+**Status (2026-11-23):** all Yandex Cloud resources behind this function (IoT registry, devices, the deployed function, service accounts, GitHub federation) were deleted, and the `cd.yml` deploy workflow was disabled because its target no longer exists. The code is kept for reference and rebuild. `backup/yandex-cloud-2026-11-23/README.md` has the inventory and the rebuild outline. The sections below describe the design as it was deployed.
+
+**Current version**: 0.16.3 (see index.py:12)
 
 **Key integration points**:
 - Yandex Smart Home API: https://yandex.ru/dev/dialogs/smart-home/doc/en/reference/post-devices-query-jrpc
@@ -19,10 +21,10 @@ This is a Yandex Cloud serverless function that implements the Yandex Smart Home
 1. User interacts with Yandex Smart Home app (Alice)
 2. Request sent to Yandex Cloud
 3. Serverless function loads and processes request
-4. Function publishes MQTT command to device via Yandex IoT Core REST API
-5. Function subscribes to device's MQTT state topic
-6. Device receives command and publishes state to MQTT topic
-7. Function receives state response and returns to Yandex Smart Home API
+4. For QUERY and ACTION, function connects to the MQTT broker and subscribes to each device's state topic
+5. Function publishes the command (or a `state` request) to the device via the Yandex IoT Core REST API
+6. Device receives the command and publishes its state to the MQTT topic
+7. Function receives the state response and returns it to Yandex Smart Home API
 
 ### Core Components
 
@@ -82,12 +84,14 @@ For non-retrievable devices (watering system):
 
 ### Deployment
 
-Deployment happens via GitHub Actions (see .github/workflows/):
+Deployment was done via GitHub Actions (see .github/workflows/; `cd.yml` is disabled, see Status above):
 
 **CI (feature branches)**: Deploys to preprod environment
 ```bash
 # Auto-triggers on push to feature** branches
 ```
+
+**CT (pull requests to main)**: `ct.yml` also deploys to the preprod environment.
 
 **CD (main branch)**: Deploys to production
 ```bash
